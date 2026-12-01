@@ -188,3 +188,428 @@
     input[type="email"]:focus,
     select:focus {
       outline: none;
+      border-color: var(--cyan-glitch);
+      box-shadow: 0 0 10px rgba(34, 211, 238, 0.35);
+    }
+
+    .hero-img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 16px;
+      border: 1px solid var(--deep-heart);
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    /* Merch Collab Lockup Banner */
+    .collab-banner {
+      background: linear-gradient(135deg, #1A0B26 0%, #3B1354 100%);
+      border: 1px solid var(--cyan-glitch);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0;
+      text-align: center;
+      box-shadow: 0 0 16px rgba(139, 92, 246, 0.25);
+    }
+
+    .collab-kicker {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--cyan-glitch);
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    /* Dark-Mode Contrast Glow so Blackletter Typography Pops Cleanly */
+    .cc-logo-main {
+      max-width: 260px;
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.45))
+              drop-shadow(0 0 12px rgba(139, 92, 246, 0.85));
+    }
+
+    .collab-tagline {
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      color: var(--text-muted);
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
+
+    /* Matching Cross-Link Portfolio Card */
+    .cross-link-card {
+      background: linear-gradient(135deg, #1E1233 0%, #2B1238 100%);
+      width: 100%;
+      max-width: 650px;
+      margin: 18px auto;
+      padding: 20px;
+      border: 2px solid var(--primary-purple);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .cross-link-card h3 {
+      margin: 0 0 4px 0;
+      font-size: 18px;
+      color: #FFFFFF;
+    }
+
+    .cross-link-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .cross-btn-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--deep-heart);
+      text-align: center;
+    }
+
+    .footer-brand p {
+      margin: 0 0 8px 0;
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+
+    .cc-logo-footer {
+      display: block;
+      margin: 0 auto 8px auto;
+      max-width: 130px;
+      height: auto;
+      filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4))
+              drop-shadow(0 0 8px rgba(139, 92, 246, 0.7));
+    }
+
+    .footer-brand .brand-name {
+      margin: 0;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--cyan-glitch);
+    }
+
+    .heart-accent {
+      letter-spacing: 0;
+      filter: drop-shadow(0 0 6px rgba(139, 92, 246, 0.85));
+    }
+
+    @media (min-width: 600px) {
+      body {
+        padding: 0 20px 44px;
+      }
+      .card, .cross-link-card {
+        padding: 24px;
+        margin: 24px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="studio-nav" aria-label="Portfolio Navigation">
+    <span class="studio-tag">💜 Codename:Chaotix Interactive Lab</span>
+    <div class="studio-links">
+      <a href="https://github.com/hexagani" target="_blank" rel="noopener">Main Portfolio (GitHub)</a>
+      <a href="https://hexagani.github.io/Eeveelution-Dex/" target="_blank" rel="noopener">Eeveelution Dex Live &rarr;</a>
+    </div>
+  </nav>
+
+  <header class="card">
+    <h1>BTS: The Legends That They Are!</h1>
+    <div class="badge-row">
+      <span class="badge">7 Members</span>
+      <span class="badge">7 Stories</span>
+      <span class="badge">1 Future</span>
+    </div>
+  </header>
+
+  <main class="card">
+    <p>Rising to a level of global fame from humble beginnings to global phenomenons rivaling —and arguably surpassing— that of The Beatles and Michael Jackson, BTS transformed the music industry from the ground up. Looking back at their early days, it’s clear they had no idea just how massive their future would become.</p>
+
+    <h2>The Traits That Turned Underdogs Into Icons</h2>
+    <ul id="attribute-list">
+      <li>Relentless Grit</li>
+      <li>Authenticity</li>
+      <li>Pure Spirits</li>
+      <li>Work Ethic</li>
+      <li>Raw Vulnerability</li>
+      <li>Unbreakable Bonds</li>
+      <li>Loyalty</li>
+    </ul>
+
+    <input type="text" id="new-attribute" placeholder="Am I missing anything? Add to the list!">
+    <button class="btn" onclick="addAttribute()">Add to List</button>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKX2evBdOk11a9LUXnKmXWfMaiPdibvItQ8hiniTAmVw&s=10" alt="Arirang photoshoot" class="hero-img">
+
+    <h2>Join the ARMY Newsletter for updates ☺️</h2>
+    <form onsubmit="handleSignup(event)">
+      <div class="form-group">
+        <label for="favorite-era" class="form-label">Choose your favorite era</label>
+        <select id="favorite-era">
+          <option value="School Trilogy">School Trilogy</option>
+          <option value="The Most Beautiful Moments In Life">The Most Beautiful Moments In Life</option>
+          <option value="Wings">Wings</option>
+          <option value="Love Yourself">Love Yourself</option>
+          <option value="Map of the Soul">Map of the Soul</option>
+          <option value="BE">BE</option>
+          <option value="Proof">Proof</option>
+          <option value="Arirang">Arirang</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="fan-email" placeholder="Enter your email here" required>
+        <button type="submit" class="btn">Join the crew</button>
+      </div>
+    </form>
+    <p id="signup-message"></p>
+
+    <h2>Official Merch Drop</h2>
+
+    <!-- Codename: BTS x Codename:Chaotix Capsule Lockup -->
+    <div class="collab-banner">
+      <div class="collab-kicker">Limited Capsule Collection &bull; BTS &times; Codename:Chaotix</div>
+      <img src="CC-logo.png" alt="Codename:Chaotix Logo" class="cc-logo-main">
+      <p class="collab-tagline">CODENAME CHAOTIX CLOTHING</p>
+    </div>
+
+    <p style="font-size: 14px; color: var(--text-muted);">Sample storefront catalog built with dynamic JS filtering.</p>
+    <div style="margin-bottom: 14px;">
+      <button class="btn" onclick="filterMerch('All')">All</button>
+      <button class="btn" onclick="filterMerch('Apparel')">Apparel</button>
+      <button class="btn" onclick="filterMerch('Accessories')">Accessories</button>
+    </div>
+    <div id="merch-grid"></div>
+  </main>
+
+  <!-- Cross-Link to Eeveelution Dex & GitHub Portfolio -->
+  <section class="cross-link-card" aria-label="More Projects">
+    <div>
+      <h3>More From Codename:Chaotix</h3>
+      <p>Explore my other live front-end &amp; UI/UX builds designed and coded from scratch.</p>
+    </div>
+    <div class="cross-btn-group">
+      <a href="https://hexagani.github.io/Eeveelution-Dex/" target="_blank" rel="noopener" class="btn">Visit Eeveelution Dex ⚡</a>
+      <a href="https://github.com/hexagani" target="_blank" rel="noopener" class="btn outline">Main Portfolio</a>
+    </div>
+  </section>
+
+  <footer class="card">
+    <button class="btn" onclick="ArmyLove()">Send Purple Heart</button>
+    <a href="https://weverse.io/bts/media/2-177840911" target="_blank" rel="noopener" class="btn">Photos of BTS in their NORMAL music video.</a>
+
+    <div class="badge-row" style="margin-top: 16px;">
+      <span class="badge" id="visit-hearts">This Visit's Hearts: 0 💜</span>
+      <span class="badge" id="today-hearts">Hearts Today: 0 💜</span>
+      <span class="badge" id="alltime-hearts">Hearts All-Time: 0 💜</span>
+    </div>
+
+    <p>They didn't just walk through open doors, they built the road from scratch and paved the way for an entire generation.</p>
+
+    <div class="footer-brand">
+      <p>Designed &amp; Curated by</p>
+      <img src="CC-logo.png" alt="Codename:Chaotix" class="cc-logo-footer">
+      <p class="brand-name"><span class="heart-accent">💜</span> Codename:Chaotix <span class="heart-accent">💜</span></p>
+    </div>
+  </footer>
+
+  <script>
+    const artist = "BTS";
+    console.log("Page loaded for:", artist);
+
+    const todayDate = new Date().toDateString();
+    let visitHearts = 0;
+    let allTimeHearts = Number(localStorage.getItem("allTimeHearts")) || 0;
+    let todayHearts = 0;
+
+    if (localStorage.getItem("heartDate") === todayDate) {
+      todayHearts = Number(localStorage.getItem("todayHearts")) || 0;
+    } else {
+      localStorage.setItem("heartDate", todayDate);
+      localStorage.setItem("todayHearts", 0);
+    }
+
+    function updateHeartText() {
+      document.getElementById("visit-hearts").textContent = "This Visit's Hearts: " + visitHearts + " 💜";
+      document.getElementById("today-hearts").textContent = "Hearts Today: " + todayHearts + " 💜";
+      document.getElementById("alltime-hearts").textContent = "Hearts All-Time: " + allTimeHearts + " 💜";
+    }
+
+    function ArmyLove() {
+      visitHearts = visitHearts + 1;
+      todayHearts = todayHearts + 1;
+      allTimeHearts = allTimeHearts + 1;
+
+      localStorage.setItem("heartDate", todayDate);
+      localStorage.setItem("todayHearts", todayHearts);
+      localStorage.setItem("allTimeHearts", allTimeHearts);
+
+      updateHeartText();
+    }
+
+    updateHeartText();
+
+    let savedAttributes = JSON.parse(localStorage.getItem("savedAttributes")) || [];
+
+    function renderCustomAttributes() {
+      const list = document.getElementById("attribute-list");
+
+      const oldCustomItems = list.querySelectorAll(".custom-trait");
+      oldCustomItems.forEach(function(item) {
+        item.remove();
+      });
+
+      savedAttributes.forEach(function(traitText, index) {
+        const newItem = document.createElement("li");
+        newItem.className = "custom-trait";
+        newItem.style.marginTop = "6px";
+        newItem.textContent = traitText + " ";
+
+        const deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "On Second Thought 😭";
+        deleteBtn.style.backgroundColor = "#1A0B26";
+        deleteBtn.style.color = "#22D3EE";
+        deleteBtn.style.border = "1px solid #8B5CF6";
+        deleteBtn.style.borderRadius = "999px";
+        deleteBtn.style.padding = "2px 10px";
+        deleteBtn.style.marginLeft = "8px";
+        deleteBtn.style.fontSize = "12px";
+        deleteBtn.style.cursor = "pointer";
+
+        deleteBtn.onclick = function() {
+          savedAttributes.splice(index, 1);
+          localStorage.setItem("savedAttributes", JSON.stringify(savedAttributes));
+          renderCustomAttributes();
+        };
+
+        newItem.appendChild(deleteBtn);
+        list.appendChild(newItem);
+      });
+    }
+
+    function addAttribute() {
+      const inputBox = document.getElementById("new-attribute");
+      const text = inputBox.value.trim();
+
+      if (text === "") return;
+
+      savedAttributes.push(text);
+      localStorage.setItem("savedAttributes", JSON.stringify(savedAttributes));
+      renderCustomAttributes();
+
+      console.log("Saved new attribute:", text);
+      inputBox.value = "";
+    }
+
+    renderCustomAttributes();
+
+    function handleSignup(event) {
+      event.preventDefault();
+
+      const email = document.getElementById("fan-email").value;
+      const era = document.getElementById("favorite-era").value;
+      const message = document.getElementById("signup-message");
+
+      message.textContent = "Welcome to the club, you won't regret it! " + email + "! Favorite era locked in: " + era + " 💜";
+      console.log("New signup:", { email: email, era: era });
+    }
+
+    const merchCatalog = [
+      {
+        title: "Beefy Yoongi Heavyweight Tee",
+        price: "$16.00",
+        category: "Apparel",
+        tag: "Limited Time Sale",
+        printifyUrl: "https://printify.com"
+      },
+      {
+        title: "OT7 Mug",
+        price: "$11.50",
+        category: "Accessories",
+        tag: "Don't You Wanna See Them Everyday?",
+        printifyUrl: "https://printify.com"
+      },
+      {
+        title: "Arirang Hoodie",
+        price: "$35.00",
+        category: "Apparel",
+        tag: "The Comfiest Hoodie You'll Ever Wear!",
+        printifyUrl: "https://printify.com"
+      },
+      {
+        title: "ARMY Holographic Sticker Pack",
+        price: "$4.00",
+        category: "Accessories",
+        tag: "New Edition",
+        printifyUrl: "https://printify.com"
+      }
+    ];
+
+    function renderMerch(itemsToShow) {
+      const grid = document.getElementById("merch-grid");
+      grid.innerHTML = "";
+
+      itemsToShow.forEach(function(item) {
+        const card = document.createElement("div");
+        card.style.border = "1px solid #8B5CF6";
+        card.style.borderRadius = "10px";
+        card.style.padding = "14px";
+        card.style.marginBottom = "12px";
+        card.style.backgroundColor = "#1A0B26";
+
+        card.innerHTML =
+          "<strong>" + item.title + "</strong> — " + item.price +
+          " <span class='badge' style='display:inline-block; margin-top:4px;'>" + item.tag + "</span><br><br>" +
+          "<a href='" + item.printifyUrl + "' target='_blank' rel='noopener' class='btn'>Preview on Printify</a>";
+
+        grid.appendChild(card);
+      });
+    }
+
+    function filterMerch(selectedCategory) {
+      if (selectedCategory === "All") {
+        renderMerch(merchCatalog);
+      } else {
+        const filtered = merchCatalog.filter(function(item) {
+          return item.category === selectedCategory;
+        });
+        renderMerch(filtered);
+      }
+    }
+
+    renderMerch(merchCatalog);
+  </script>
+
+</body>
+</html>
